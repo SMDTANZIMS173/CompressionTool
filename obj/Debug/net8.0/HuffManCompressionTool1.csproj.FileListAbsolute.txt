@@ -1,0 +1,14 @@
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\bin\Debug\net8.0\HuffManCompressionTool1.exe
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\bin\Debug\net8.0\HuffManCompressionTool1.deps.json
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\bin\Debug\net8.0\HuffManCompressionTool1.runtimeconfig.json
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\bin\Debug\net8.0\HuffManCompressionTool1.dll
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\bin\Debug\net8.0\HuffManCompressionTool1.pdb
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\obj\Debug\net8.0\HuffManCompressionTool1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\obj\Debug\net8.0\HuffManCompressionTool1.AssemblyInfoInputs.cache
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\obj\Debug\net8.0\HuffManCompressionTool1.AssemblyInfo.cs
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\obj\Debug\net8.0\HuffManCompressionTool1.csproj.CoreCompileInputs.cache
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\obj\Debug\net8.0\HuffManCompressionTool1.dll
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\obj\Debug\net8.0\refint\HuffManCompressionTool1.dll
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\obj\Debug\net8.0\HuffManCompressionTool1.pdb
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\obj\Debug\net8.0\HuffManCompressionTool1.genruntimeconfig.cache
+C:\Users\smdta\source\repos\HuffmanCompressionTool\HuffManCompressionTool1\obj\Debug\net8.0\ref\HuffManCompressionTool1.dll
